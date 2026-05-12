@@ -121,3 +121,8 @@ nodeSelector: {}
 tolerations: []
 
 affinity: {}
+
+envVars:
+   COLOR: "blue"
+   SIZE: "large"
+   DEBUG_MODE: "true"
